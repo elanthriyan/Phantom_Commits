@@ -112,3 +112,5 @@ tokens with a server-side secret."
 ## Leaderboard
 
 Visit http://localhost:5001/leaderboard to see current standings.
+
+## Additional Notes
